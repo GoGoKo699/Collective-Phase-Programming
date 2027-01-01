@@ -50,17 +50,16 @@ v_k=\bigoplus_{j=1}^{M}\sqrt{F_j}|k\rangle
 are orthonormal by completeness. Let D multiply block j by a unit phase chosen to make the sum over k of wₖ times the inner products of consecutive columns in that block real and nonnegative after multiplication. Set uₖ = Dᵏvₖ. The actual coherence factor of each decoder has modulus at most one by trace norm contraction. Replacing each by the aligning phase only increases the real first coefficient. Thus its deficit from B is at least
 
 ```math
-B-\sum_{k=0}^{N-1} w_k\operatorname{Re}\langle u_k,u_{k+1}\rangle
+B-\sum_{k=0}^{N-1} w_k\mathrm{Re}\,\langle u_k,u_{k+1}\rangle
 =\tfrac12\sum_{k=0}^{N-1} w_k\|u_{k+1}-u_k\|^2 .
 ```
 
 This is the [clock coherence inequality](https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost/blob/main/science/clock-floor.md). The alignment is a bound and grants the controller no information about θ.
 
-Take K consecutive charges starting at a, with 2 ≤ K ≤ N+1. Write w for the minimum of the K−1 internal weights. Applying any integer power of D to uₐ keeps it within the span S of its M separate blocks. Since the original columns are orthonormal, the sum of their squared projections onto S over this interval is at most M. Hence
+Take K consecutive charges starting at a, with 2 ≤ K ≤ N+1. Write w for the minimum of the K−1 internal weights. Applying any integer power of D to uₐ keeps it within the span S of its M separate blocks. Since the original columns are orthonormal, the sum of their squared projections onto S over this interval is at most M. The distance from vₖ to S is at most the norm of vₖ − D⁻ᵏuₐ, which equals the norm of uₖ − uₐ. Hence
 
 ```math
-K-M \ \le\ \sum_{k=a}^{a+K-1} \|v_k-D^{-k}u_a\|^2
-=\sum_{k=a}^{a+K-1}\|u_k-u_a\|^2
+K-M \ \le\ \sum_{k=a}^{a+K-1}\|u_k-u_a\|^2
 \ \le\ K^2\sum_{k=a}^{a+K-2}\|u_{k+1}-u_k\|^2 .
 ```
 
