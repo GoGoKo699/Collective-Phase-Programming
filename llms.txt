@@ -1,0 +1,8 @@
+# What shared randomness saves in collective phase programming
+
+- README.md gives the question, resource model and headline result.
+- science/result.md defines the task and the claim. One seed value gives private randomization alone. Two give half its leading error. Arbitrary shared randomness can reduce the coefficient to one third of its private value. The offset is hidden from the output user. An exact angle and calibrated rotations are available to the controller and processor respectively.
+- science/arcs.md develops the remaining proof. Localization and the finite-seed bound.
+- learning/README.md links the source bridge and the 30 milestones.
+- references/README.md identifies earlier results and their relation to this work.
+- verification/README.md explains the finite checks. Run python3 verification/check.py from the repository root.
