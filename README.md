@@ -23,6 +23,14 @@ The controller interpolates between neighboring blocks of angles. The shared see
 
 Run `python3 verification/check.py` from the repository root with Python 3.10 or later.
 
+## When the controller receives a quantum clock
+
+N identical equatorial qubits carry an unknown angle. The controller now sends one of M classical messages for **one** later data qubit. The controller can match the unrestricted clock’s leading worst-case half-diamond error 1/(4N) if and only if M/√N tends to infinity. This remains necessary with unlimited hidden shared randomness.
+
+[Quantum-Phase-Programming-Cost](https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost) supplies the clock coherence bound and the exact finite threshold of N+1 messages with one shared bit or N+2 without sharing. Here the measured angle can be interpolated privately. A bound on orthogonal measurement columns shows why no fixed multiple of √N messages suffices for the leading coefficient.
+
+[Proof and model](science/clock-alphabet.md) · [Finite check](verification/check_clock_alphabet.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

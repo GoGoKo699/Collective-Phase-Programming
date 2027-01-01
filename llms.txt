@@ -6,3 +6,5 @@
 - learning/README.md links the source bridge and the 30 milestones.
 - references/README.md identifies earlier results and their relation to this work.
 - verification/README.md explains the finite checks. Run python3 verification/check.py from the repository root.
+
+For an angle supplied by N identical clock qubits, see science/clock-alphabet.md. One later physical gate reaches leading half-diamond error 1/(4N) exactly when M messages satisfy M/√N tending to infinity. Run python3 verification/check_clock_alphabet.py.

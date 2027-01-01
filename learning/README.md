@@ -48,4 +48,10 @@ The first 10 milestones develop the background needed to answer “What can a sh
 | M29 · M28 | What changes for unrestricted shared randomness? | Integrate the small-error covering probability instead of discarding rare seeds. [Proof](../science/arcs.md) |
 | M30 · M29 | How much does one shared bit buy? | Evaluate the coefficient for one and two seed values and compare with unlimited sharing. [Model](../science/result.md) |
 
+## Applying the interpolation argument to a measured clock
+
+Return to M04, M06 and M17 with John Watrous, *The Theory of Quantum Information* (Cambridge, 2018). In [§2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf), use measurement completeness to show that stacking the square roots of the effects gives an isometry. In [§3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf), test the averaged channel on a Bell pair. The estimate can be rounded with the same private rule as a known angle.
+
+Why can a large shared seed fail to help? In the [clock argument](../science/clock-alphabet.md) follow one seed through the column bound before taking the average. Compare the dimension of the span of one vector’s message blocks with the number of central charges. Use the [grouped Fourier example](../verification/check_clock_alphabet.py) to see the loss directly.
+
 [Overview](../README.md) · [Scientific context](../references/README.md)
